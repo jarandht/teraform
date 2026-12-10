@@ -1,0 +1,1 @@
+variable "vm-id" { type = string }
